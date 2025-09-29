@@ -1,0 +1,21 @@
+https://github.com/EMAD7461/flight-reservation-app
+
+# requirements.txt for Flight Reservation App
+# Runtime dependencies (core)
+Pillow>=10.0.0
+PyInstaller>=5.10.1
+customtkinter>=6.4.2
+tkcalendar>=1.7.0
+ttkthemes>=3.2.2
+
+# Optional / Useful utilities (development & packaging)
+python-dotenv>=1.0.0   # load .env configuration (optional)
+pytest>=7.4.0          # testing (optional)
+flake8>=6.0.0          # linting (optional)
+
+# Notes:
+# - tkinter and sqlite3 are part of the Python standard library (no pip install required).
+# - If you don't want pinned minimum versions, remove the ">=" parts to always install latest.
+# - To install: run `pip install -r requirements.txt` in your project virtual environment.
+# - Tell me if you used any other libraries (e.g., SQLAlchemy, pandas, requests) and
+#   I will add them with appropriate versions.
